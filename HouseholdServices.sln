@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HouseholdDesign", "HouseholdDesign\HouseholdDesign.csproj", "{32403989-31C8-4ECD-ADE3-028556EC0919}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "Household.Models", "Household.Models\Household.Models.shproj", "{25BFB2EE-8898-4CD8-AA51-0F0432A13115}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HouseholdServices", "HouseholdServices\HouseholdServices.csproj", "{3412DA46-899F-45DC-9E1A-81E2E65186D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reports", "Reports\Reports.csproj", "{A712ED51-5BF2-4D05-B0E1-7016182FEE93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RDLC", "Rdlc\RDLC\RDLC.csproj", "{F7F47B4B-E297-40D2-836E-B6018662B9B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32403989-31C8-4ECD-ADE3-028556EC0919}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32403989-31C8-4ECD-ADE3-028556EC0919}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32403989-31C8-4ECD-ADE3-028556EC0919}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{32403989-31C8-4ECD-ADE3-028556EC0919}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32403989-31C8-4ECD-ADE3-028556EC0919}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32403989-31C8-4ECD-ADE3-028556EC0919}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{3412DA46-899F-45DC-9E1A-81E2E65186D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3412DA46-899F-45DC-9E1A-81E2E65186D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3412DA46-899F-45DC-9E1A-81E2E65186D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3412DA46-899F-45DC-9E1A-81E2E65186D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A712ED51-5BF2-4D05-B0E1-7016182FEE93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A712ED51-5BF2-4D05-B0E1-7016182FEE93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A712ED51-5BF2-4D05-B0E1-7016182FEE93}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A712ED51-5BF2-4D05-B0E1-7016182FEE93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A712ED51-5BF2-4D05-B0E1-7016182FEE93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A712ED51-5BF2-4D05-B0E1-7016182FEE93}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{F7F47B4B-E297-40D2-836E-B6018662B9B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7F47B4B-E297-40D2-836E-B6018662B9B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7F47B4B-E297-40D2-836E-B6018662B9B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7F47B4B-E297-40D2-836E-B6018662B9B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5ECB64D1-5F6D-44BD-B2B4-35D820E2F83F}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		Household.Models\Household.Models.projitems*{25bfb2ee-8898-4cd8-aa51-0f0432a13115}*SharedItemsImports = 13
+		Household.Models\Household.Models.projitems*{32403989-31c8-4ecd-ade3-028556ec0919}*SharedItemsImports = 5
+		Household.Models\Household.Models.projitems*{3412da46-899f-45dc-9e1a-81e2e65186d0}*SharedItemsImports = 5
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Run",
+    "Projects": [
+      {
+        "Path": "HouseholdDesign\\HouseholdDesign.csproj",
+        "Action": "Start",
+        "DebugTarget": "Windows Machine"
+      },
+      {
+        "Path": "HouseholdServices\\HouseholdServices.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      }
+    ]
+  }
+]
